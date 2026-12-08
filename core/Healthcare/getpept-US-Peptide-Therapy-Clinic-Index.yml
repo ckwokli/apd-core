@@ -1,0 +1,43 @@
+---
+title: getpept U.S. Peptide Therapy Clinic Index (2026)
+homepage: https://getpept.io/data/
+category: Healthcare
+description: Independent, source-checked open dataset of 242 U.S. peptide therapy clinic locations across 30 cities and 24 states, covering clinic-published prices, named peptides and GLP-1s, named MD/DO/NP/PA oversight, confirmed active state medical board licenses, and 503A/503B compounding pharmacy disclosures with source URLs and check dates.
+version: 2026.12
+keywords: peptide therapy, peptide clinics, healthcare pricing, medical oversight, state medical boards, 503A, 503B, compounding pharmacy, BPC-157, sermorelin, tirzepatide, United States
+image: https://getpept.io/assets/logo.png
+temporal: 2026-12
+spatial: United States
+access_level: public
+copyrights:
+accrual_periodicity: weekly
+specification: https://getpept.io/openapi.json
+data_quality: true
+data_dictionary: https://getpept.io/data/schema.json
+language: en
+license: Public open-access dataset (see https://getpept.io/data/)
+publisher:
+  - name: Peptimonium, LLC (getpept)
+    web: https://getpept.io/
+organization:
+  - name: getpept
+    web: https://getpept.io/
+issued_time: 2026-12-08
+sources:
+  - name: Open Dataset Hub
+    access_url: https://getpept.io/data/
+  - name: Clinics CSV download
+    access_url: https://getpept.io/data/clinics.csv
+  - name: Clinics JSON download
+    access_url: https://getpept.io/data/clinics.json
+  - name: Named Peptides JSON download
+    access_url: https://getpept.io/data/peptides.json
+  - name: GitHub Open Data Mirror
+    access_url: https://github.com/ckwokli/getpept-mcp
+references:
+  - title: 2026 U.S. Peptide Clinic Pricing & Oversight Report
+    reference: https://getpept.io/landscape-2026/
+  - title: getpept Methodology & Scoring Formula
+    reference: https://getpept.io/how-we-rank/
+  - title: getpept OpenAPI 3.1 & MCP Reference
+    reference: https://getpept.io/for-agents/
