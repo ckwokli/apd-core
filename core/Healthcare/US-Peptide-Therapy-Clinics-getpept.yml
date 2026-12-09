@@ -1,0 +1,45 @@
+---
+title: U.S. Peptide Therapy Clinics, Prices & Clinician License Index (getpept)
+homepage: https://getpept.io/data/
+category: Healthcare
+description: Source-checked, brick-and-mortar U.S. peptide therapy clinic dataset across 30+ major metros, with published prices, named peptides, state medical board license confirmations, NPI Registry links, and transparent 100-point scoring. Updated continuously in JSON and CSV with full per-fact source URLs and check dates.
+version: "2026.12"
+keywords: healthcare, clinics, peptide therapy, medical licensing, price transparency, United States, NPI, open data
+image:
+temporal: 2026-12
+spatial: United States
+access_level: public
+copyrights:
+accrual_periodicity: weekly
+specification: https://getpept.io/data/schema.json
+data_quality: true
+data_dictionary: https://getpept.io/for-agents/
+language: en
+license: Public read access; see https://getpept.io/data/#reuse
+publisher:
+  - name: getpept
+    web: https://getpept.io/
+organization:
+  - name: getpept
+    web: https://getpept.io/
+issued_time: 2026-12-09
+sources:
+  - name: Clinics JSON
+    access_url: https://getpept.io/data/clinics.json
+  - name: Clinics CSV
+    access_url: https://getpept.io/data/clinics.csv
+  - name: Peptides JSON
+    access_url: https://getpept.io/data/peptides.json
+  - name: Compounding Pharmacies JSON
+    access_url: https://getpept.io/data/pharmacies.json
+  - name: Cities Summary JSON
+    access_url: https://getpept.io/data/cities.json
+  - name: Hugging Face Mirror
+    access_url: https://huggingface.co/datasets/getpeptides/us-peptide-therapy-clinics
+  - name: Kaggle Mirror
+    access_url: https://www.kaggle.com/datasets/getpept/us-peptide-therapy-clinics-and-prices
+references:
+  - title: getpept Scoring Methodology
+    reference: https://getpept.io/how-we-rank/
+  - title: getpept 2026 U.S. Peptide Clinic Landscape Report
+    reference: https://getpept.io/landscape-2026/
